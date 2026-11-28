@@ -1,0 +1,7 @@
+{
+  "plan": "PLAN.md",
+  "total_days": 30,
+  "completed": [
+    {"day": 1, "feature": "OpenAI-compatible LLM client", "date": "2026-11-28"}
+  ]
+}
