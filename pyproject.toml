@@ -17,4 +17,6 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+# Day-N folders are self-contained snapshots; run them with `pytest Day-N`.
+norecursedirs = ["Day-*", ".*", "build", "dist", "*.egg", "*.egg-info", "venv"]
 pythonpath = ["src"]
