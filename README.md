@@ -15,12 +15,23 @@ pytest
 
 Tests are offline. Real model calls are optional and read keys from environment variables (`OPENAI_API_KEY`, `OPENROUTER_API_KEY`, `GEMINI_API_KEY`) or use a local Ollama server.
 
+## Day folders
+
+Every finished day also has a self-contained snapshot folder, `Day-1`, `Day-2`, and so on. A snapshot holds that day's
+README, code, tests and demo; when a day builds on the previous one, the earlier code is carried forward into it.
+Root `pytest` runs the cumulative package in `src/` and `tests/` and skips the snapshots. Run a snapshot with:
+
+```bash
+pytest Day-2
+python Day-2/demo.py
+```
+
 ## Progress
 
 | Day | Feature | Status |
 |----:|---------|:------:|
 | 1 | [OpenAI-compatible LLM client](days/day01_llm_client/README.md) | done |
-| 2 | Website summarizer | |
+| 2 | [Website summarizer](days/day02_website_summarizer/README.md) | done |
 | 3 | Token counter and cost estimator | |
 | 4 | Two-step brochure generator with streaming | |
 | 5 | Multi-model arena | |
