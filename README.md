@@ -1,2 +1,51 @@
-# 30_Days_GenAI
-30 days of small GenAI features: LLM engineering, RAG, QLoRA and agents
+# 30 Days of GenAI
+
+One small, tested feature per day for 30 days, following the 8-week syllabus of the Udemy course
+*AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents* (Ligency, Ed Donner).
+The code is my own practice implementation of the ideas, not a copy of the course notebooks.
+
+The full day-by-day plan is in [PLAN.md](PLAN.md). Machine-readable progress is in `progress.json`.
+
+## Run it
+
+```bash
+pip install -e .[dev]
+pytest
+```
+
+Tests are offline. Real model calls are optional and read keys from environment variables (`OPENAI_API_KEY`, `OPENROUTER_API_KEY`, `GEMINI_API_KEY`) or use a local Ollama server.
+
+## Progress
+
+| Day | Feature | Status |
+|----:|---------|:------:|
+| 1 | [OpenAI-compatible LLM client](days/day01_llm_client/README.md) | done |
+| 2 | Website summarizer | |
+| 3 | Token counter and cost estimator | |
+| 4 | Two-step brochure generator with streaming | |
+| 5 | Multi-model arena | |
+| 6 | Gradio streaming chat UI | |
+| 7 | Tool registry and dispatch loop | |
+| 8 | Airline assistant tools with SQLite | |
+| 9 | Hugging Face pipelines CLI | |
+| 10 | Chat-template and special-token explorer | |
+| 11 | Meeting-minutes generator | |
+| 12 | Elo leaderboard | |
+| 13 | Connect Four benchmark harness | |
+| 14 | Code-translation harness | |
+| 15 | Document loader and chunkers | |
+| 16 | Embedding store | |
+| 17 | RAG pipeline with history and citations | |
+| 18 | RAG evals (recall@k, MRR, nDCG) | |
+| 19 | Advanced RAG (rewrite, RRF, re-rank) | |
+| 20 | Dataset curation | |
+| 21 | Batch JSONL builder and parser | |
+| 22 | Price-prediction baselines | |
+| 23 | Fine-tuning data prep and job poller | |
+| 24 | LoRA/QLoRA calculator | |
+| 25 | QLoRA config builder | |
+| 26 | TRL SFT training script | |
+| 27 | Fine-tune evaluation utilities | |
+| 28 | Structured outputs with Pydantic | |
+| 29 | Multi-agent planner | |
+| 30 | Capstone: agents in a Gradio UI | |
