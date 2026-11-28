@@ -42,4 +42,5 @@ All code in this repo is written from scratch to practise the same ideas; it is 
 - Small: one focused module (about 150 lines or less), its tests, and a short day README.
 - Offline first: tests never call a paid API. Real providers are optional and read keys from environment variables.
 - Never commit secrets, datasets, model weights or notebooks with outputs.
+- Every day also gets a `Day-N` snapshot folder (no zero padding) with its README, code, tests and demo. If the day builds on the previous one, copy `Day-(N-1)` there and apply the update; if the feature is independent, the folder holds only that day's files. Run it with `pytest Day-N`.
 - Commit message: `Day NN: <feature>`.
