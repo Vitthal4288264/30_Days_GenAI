@@ -22,8 +22,8 @@ README, code, tests and demo; when a day builds on the previous one, the earlier
 Root `pytest` runs the cumulative package in `src/` and `tests/` and skips the snapshots. Run a snapshot with:
 
 ```bash
-pytest Day-2
-python Day-2/demo.py
+pytest Day-3
+python Day-3/demo.py
 ```
 
 ## Progress
@@ -32,7 +32,7 @@ python Day-2/demo.py
 |----:|---------|:------:|
 | 1 | [OpenAI-compatible LLM client](days/day01_llm_client/README.md) | done |
 | 2 | [Website summarizer](days/day02_website_summarizer/README.md) | done |
-| 3 | Token counter and cost estimator | |
+| 3 | [Token counter and cost estimator](days/day03_token_cost_estimator/README.md) | done |
 | 4 | Two-step brochure generator with streaming | |
 | 5 | Multi-model arena | |
 | 6 | Gradio streaming chat UI | |
