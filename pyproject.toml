@@ -11,6 +11,7 @@ dependencies = []
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
+tokens = ["tiktoken>=0.7"]  # exact OpenAI-style token counts (Day 3)
 
 [tool.setuptools.packages.find]
 where = ["src"]
