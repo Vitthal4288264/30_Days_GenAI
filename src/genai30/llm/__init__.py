@@ -1,3 +1,4 @@
+from .arena import Result, Speaker, Turn, clients_from_specs, converse, fastest, format_table, format_transcript, perspective, run_arena
 from .client import ChatClient, LLMError, Provider, fake_transport
 from .stream import StreamingClient, fake_stream_transport, http_stream_transport, iter_sse_text
 from .tokens import (
@@ -19,17 +20,27 @@ __all__ = [
     "LLMError",
     "ModelSpec",
     "Provider",
+    "Result",
+    "Speaker",
     "StreamingClient",
+    "Turn",
+    "clients_from_specs",
+    "converse",
     "count_messages",
     "estimate_call",
     "estimate_cost",
     "fake_stream_transport",
     "fake_transport",
+    "fastest",
     "format_estimate",
+    "format_table",
+    "format_transcript",
     "heuristic_tokens",
     "http_stream_transport",
     "iter_sse_text",
     "load_specs",
+    "perspective",
+    "run_arena",
     "tiktoken_counter",
     "trim_history",
 ]
