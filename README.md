@@ -22,8 +22,8 @@ README, code, tests and demo; when a day builds on the previous one, the earlier
 Root `pytest` runs the cumulative package in `src/` and `tests/` and skips the snapshots. Run a snapshot with:
 
 ```bash
-pytest Day-6
-python Day-6/demo.py
+pytest Day-7
+python Day-7/demo.py
 ```
 
 ## Progress
@@ -36,7 +36,7 @@ python Day-6/demo.py
 | 4 | [Two-step brochure generator with streaming](days/day04_brochure_generator/README.md) | done |
 | 5 | [Multi-model arena](days/day05_model_arena/README.md) | done |
 | 6 | [Gradio streaming chat UI](days/day06_chat_ui/README.md) | done |
-| 7 | Tool registry and dispatch loop | |
+| 7 | [Tool registry and dispatch loop](days/day07_tool_registry/README.md) | done |
 | 8 | Airline assistant tools with SQLite | |
 | 9 | Hugging Face pipelines CLI | |
 | 10 | Chat-template and special-token explorer | |
