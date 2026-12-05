@@ -9,6 +9,7 @@
     {"day": 5, "feature": "Multi-model arena with latency table and LLM-vs-LLM chat", "date": "2026-12-02"},
     {"day": 6, "feature": "Gradio streaming chat UI with a system prompt", "date": "2026-12-03"},
     {"day": 7, "feature": "Tool registry and dispatch loop", "date": "2026-12-04"},
-    {"day": 8, "feature": "Airline assistant tools with SQLite", "date": "2026-12-05"}
+    {"day": 8, "feature": "Airline assistant tools with SQLite", "date": "2026-12-05"},
+    {"day": 9, "feature": "Hugging Face pipelines CLI", "date": "2026-12-06"}
   ]
 }
