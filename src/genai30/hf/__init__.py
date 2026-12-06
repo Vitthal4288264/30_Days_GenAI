@@ -1,18 +1,43 @@
+from .compare import (Row, bpe_tokenizer, byte_tokens, char_tokens, compare, hf_render, hf_specials, load_tokenizer,
+                      table, train_bpe, word_tokens)
 from .pipelines import TASKS, Entity, Sentiment, analyze_sentiment, find_entities, load, main, model_name
 from .qa import Answer, ExtractiveQA, HFError, answer_question, best_span
+from .templates import (FORMATS, ChatFormat, Piece, TemplateError, explain, find_specials, get_format, guess_formats,
+                        render, split_specials)
 
 __all__ = [
+    "FORMATS",
     "TASKS",
     "Answer",
+    "ChatFormat",
     "Entity",
     "ExtractiveQA",
     "HFError",
+    "Piece",
+    "Row",
     "Sentiment",
+    "TemplateError",
     "analyze_sentiment",
     "answer_question",
     "best_span",
+    "bpe_tokenizer",
+    "byte_tokens",
+    "char_tokens",
+    "compare",
+    "explain",
     "find_entities",
+    "find_specials",
+    "get_format",
+    "guess_formats",
+    "hf_render",
+    "hf_specials",
     "load",
+    "load_tokenizer",
     "main",
     "model_name",
+    "render",
+    "split_specials",
+    "table",
+    "train_bpe",
+    "word_tokens",
 ]
