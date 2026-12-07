@@ -13,7 +13,7 @@ dependencies = []
 dev = ["pytest>=8"]
 tokens = ["tiktoken>=0.7"]  # exact OpenAI-style token counts (Day 3)
 ui = ["gradio>=5"]  # the browser chat UI (Day 6)
-hf = ["transformers>=4.40", "torch>=2.2"]  # running Hugging Face models (Day 9)
+hf = ["transformers>=4.40", "torch>=2.2"]  # running Hugging Face models (Day 9) and local Whisper (Day 11)
 templates = ["transformers>=4.40", "jinja2>=3.1"]  # real tokenizers and chat templates, no torch (Day 10)
 
 [tool.setuptools.packages.find]
