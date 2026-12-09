@@ -22,8 +22,8 @@ README, code, tests and demo; when a day builds on the previous one, the earlier
 Root `pytest` runs the cumulative package in `src/` and `tests/` and skips the snapshots. Run a snapshot with:
 
 ```bash
-pytest Day-12
-python Day-12/demo.py
+pytest Day-13
+python Day-13/demo.py
 ```
 
 ## Progress
@@ -42,7 +42,7 @@ python Day-12/demo.py
 | 10 | [Chat-template and special-token explorer](days/day10_chat_templates/README.md) | done |
 | 11 | [Meeting-minutes generator](days/day11_meeting_minutes/README.md) | done |
 | 12 | [Elo leaderboard from model battles](days/day12_elo_leaderboard/README.md) | done |
-| 13 | Connect Four benchmark harness | |
+| 13 | [Connect Four engine, minimax baseline and LLM-player harness](days/day13_connect_four/README.md) | done |
 | 14 | Code-translation harness | |
 | 15 | Document loader and chunkers | |
 | 16 | Embedding store | |
