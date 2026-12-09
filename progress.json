@@ -13,6 +13,7 @@
     {"day": 9, "feature": "Hugging Face pipelines CLI", "date": "2026-12-06"},
     {"day": 10, "feature": "Chat-template and special-token explorer", "date": "2026-12-07"},
     {"day": 11, "feature": "Meeting-minutes generator", "date": "2026-12-08"},
-    {"day": 12, "feature": "Elo leaderboard from model battles", "date": "2026-12-09"}
+    {"day": 12, "feature": "Elo leaderboard from model battles", "date": "2026-12-09"},
+    {"day": 13, "feature": "Connect Four engine, minimax baseline and LLM-player harness", "date": "2026-12-10"}
   ]
 }
