@@ -4,20 +4,26 @@ from .headings import find_headings, heading_chunks
 from .htmltext import html_to_text
 from .loader import FORMATS, Document, LoaderError, load_directory, load_file, normalize
 from .pipeline import STRATEGIES, chunk_document, chunk_documents, from_jsonl, to_jsonl
+from .store import Embedder, Hit, VectorStore, api_embedder, hash_embedder
 
 __all__ = [
     "Chunk",
     "ChunkStats",
     "DEFAULT_SEPARATORS",
     "Document",
+    "Embedder",
     "FORMATS",
+    "Hit",
     "LoaderError",
     "STRATEGIES",
+    "VectorStore",
+    "api_embedder",
     "chunk_document",
     "chunk_documents",
     "find_headings",
     "fixed_chunks",
     "from_jsonl",
+    "hash_embedder",
     "heading_chunks",
     "html_to_text",
     "load_directory",
