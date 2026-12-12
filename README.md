@@ -22,8 +22,8 @@ README, code, tests and demo; when a day builds on the previous one, the earlier
 Root `pytest` runs the cumulative package in `src/` and `tests/` and skips the snapshots. Run a snapshot with:
 
 ```bash
-pytest Day-15
-python Day-15/demo.py
+pytest Day-16
+python Day-16/demo.py
 ```
 
 ## Progress
@@ -45,7 +45,7 @@ python Day-15/demo.py
 | 13 | [Connect Four engine, minimax baseline and LLM-player harness](days/day13_connect_four/README.md) | done |
 | 14 | [Code-translation harness: Python to C++ or Rust, built and timed in a sandbox](days/day14_code_translation/README.md) | done |
 | 15 | [Document loader and chunkers: fixed, recursive and heading-aware](days/day15_document_chunking/README.md) | done |
-| 16 | Embedding store | |
+| 16 | [Embedding store: pluggable embedder, cosine search, saved to disk](days/day16_embedding_store/README.md) | done |
 | 17 | RAG pipeline with history and citations | |
 | 18 | RAG evals (recall@k, MRR, nDCG) | |
 | 19 | Advanced RAG (rewrite, RRF, re-rank) | |
