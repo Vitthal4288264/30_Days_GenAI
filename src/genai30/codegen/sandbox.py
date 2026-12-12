@@ -27,7 +27,7 @@ except ImportError:  # pragma: no cover
 
 BUILD_FILE_MB = 256  # the largest file a build may write
 RUN_FILE_MB = 16  # the largest file a run may write; stops a runaway print loop
-KEEP_ENV = ("PATH", "LANG", "LC_ALL", "LD_LIBRARY_PATH", "SYSTEMROOT", "RUSTUP_TOOLCHAIN")
+KEEP_ENV = ("PATH", "LD_LIBRARY_PATH", "SYSTEMROOT", "RUSTUP_TOOLCHAIN")
 
 
 class ToolMissing(RuntimeError):
@@ -72,7 +72,9 @@ class Execution:
 
 def _env(root: Path) -> dict[str, str]:
     env = {key: os.environ[key] for key in KEEP_ENV if key in os.environ}
-    env.update(HOME=str(root), TMPDIR=str(root))
+    # LC_ALL=C keeps compiler messages plain ASCII and identical on every machine: a UTF-8 locale makes g++
+    # print curly quotes (expected ‘;’). Python children still get UTF-8 I/O (PEP 538/540).
+    env.update(HOME=str(root), TMPDIR=str(root), LC_ALL="C")
     for name, default in (("RUSTUP_HOME", ".rustup"), ("CARGO_HOME", ".cargo")):  # rustc finds its toolchain here
         path = os.environ.get(name) or str(Path.home() / default)
         if Path(path).is_dir():

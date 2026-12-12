@@ -856,3 +856,11 @@ def test_cli_with_a_real_compiler(files, capsys):
     (files / "prog.cpp").write_text(CPP_SUM)
     assert run_cli(files, "--translation", str(files / "prog.cpp")) == 0
     assert capsys.readouterr().out.startswith("ok: Python ")
+
+
+def test_sandbox_pins_the_locale_so_compiler_messages_stay_ascii(monkeypatch, tmp_path):
+    from genai30.codegen.sandbox import _env
+    monkeypatch.setenv("LANG", "C.UTF-8")
+    monkeypatch.setenv("LC_ALL", "en_US.UTF-8")
+    env = _env(tmp_path)
+    assert env["LC_ALL"] == "C" and "LANG" not in env
