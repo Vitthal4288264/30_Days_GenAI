@@ -18,6 +18,7 @@
     {"day": 14, "feature": "Code-translation harness with a sandboxed build-and-time runner", "date": "2026-12-11"},
     {"day": 15, "feature": "Document loader and chunkers (fixed, recursive, heading-aware)", "date": "2026-12-12"},
     {"day": 16, "feature": "Embedding store with pluggable embedder and cosine search", "date": "2026-12-13"},
-    {"day": 17, "feature": "RAG pipeline with conversation history and citations", "date": "2026-12-14"}
+    {"day": 17, "feature": "RAG pipeline with conversation history and citations", "date": "2026-12-14"},
+    {"day": 18, "feature": "RAG retrieval evals: recall@k, MRR and nDCG on a golden set", "date": "2026-12-15"}
   ]
 }
