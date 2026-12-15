@@ -1,3 +1,5 @@
+from .advanced import (AdvancedRetriever, expand_query, llm_scorer, overlap_scorer, reciprocal_rank_fusion, rerank,
+                       rewrite_query)
 from .chat import NO_ANSWER, Answer, RagChat, check_citations, format_answer, format_sources
 from .chunkers import DEFAULT_SEPARATORS, fixed_chunks, recursive_chunks
 from .core import Chunk, ChunkStats, summarize
@@ -10,6 +12,7 @@ from .pipeline import STRATEGIES, chunk_document, chunk_documents, from_jsonl, t
 from .store import Embedder, Hit, VectorStore, api_embedder, hash_embedder
 
 __all__ = [
+    "AdvancedRetriever",
     "Answer",
     "Case",
     "CaseResult",
@@ -32,6 +35,7 @@ __all__ = [
     "chunk_document",
     "chunk_documents",
     "evaluate",
+    "expand_query",
     "find_headings",
     "format_answer",
     "format_report",
@@ -42,14 +46,19 @@ __all__ = [
     "hash_embedder",
     "heading_chunks",
     "html_to_text",
+    "llm_scorer",
     "load_directory",
     "load_file",
     "load_golden",
     "ndcg_at_k",
     "normalize",
+    "overlap_scorer",
     "recall_at_k",
     "reciprocal_rank",
+    "reciprocal_rank_fusion",
     "recursive_chunks",
+    "rerank",
+    "rewrite_query",
     "summarize",
     "sweep_cutoffs",
     "to_jsonl",
