@@ -21,6 +21,7 @@
     {"day": 17, "feature": "RAG pipeline with conversation history and citations", "date": "2026-12-14"},
     {"day": 18, "feature": "RAG retrieval evals: recall@k, MRR and nDCG on a golden set", "date": "2026-12-15"},
     {"day": 19, "feature": "Advanced RAG: query rewriting, expansion, rank fusion and re-ranking", "date": "2026-12-16"},
-    {"day": 20, "feature": "Dataset curation: dedupe, length filter, weighted sampling, splits and JSONL export", "date": "2026-12-17"}
+    {"day": 20, "feature": "Dataset curation: dedupe, length filter, weighted sampling, splits and JSONL export", "date": "2026-12-17"},
+    {"day": 21, "feature": "Batch JSONL builder and result parser for batch LLM APIs", "date": "2026-12-18"}
   ]
 }
