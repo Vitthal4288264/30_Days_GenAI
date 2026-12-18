@@ -22,8 +22,8 @@ README, code, tests and demo; when a day builds on the previous one, the earlier
 Root `pytest` runs the cumulative package in `src/` and `tests/` and skips the snapshots. Run a snapshot with:
 
 ```bash
-pytest Day-21
-python Day-21/demo.py
+pytest Day-22
+python Day-22/demo.py
 ```
 
 ## Progress
@@ -51,7 +51,7 @@ python Day-21/demo.py
 | 19 | [Advanced RAG: query rewriting, expansion, rank fusion and re-ranking](days/day19_advanced_rag/README.md) | done |
 | 20 | [Dataset curation: dedupe, length filter, weighted sampling, splits and JSONL export](days/day20_dataset_curation/README.md) | done |
 | 21 | [Batch JSONL builder and result parser for batch LLM APIs](days/day21_batch_jsonl/README.md) | done |
-| 22 | Price-prediction baselines | |
+| 22 | [Price-prediction baselines: mean, bag-of-words ridge regression, random forest and scores](days/day22_price_baselines/README.md) | done |
 | 23 | Fine-tuning data prep and job poller | |
 | 24 | LoRA/QLoRA calculator | |
 | 25 | QLoRA config builder | |
