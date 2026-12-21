@@ -13,7 +13,7 @@ Three new modules in `src/genai30/lora/`, next to Day 24's calculator. Standard 
 ## Try it
 
 ```bash
-pytest tests/test_day25_qlora_config.py      # 152 tests, all offline (4 more run only if torch, transformers, peft and trl are installed)
+pytest tests/test_day25_qlora_config.py      # 153 tests, all offline (3 more run only if torch, transformers, peft and trl are installed, and 1 needs a GPU)
 python days/day25_qlora_config/demo.py       # after pip install -e .
 python -m genai30.lora.config_cli new --gpu t4 --shape 8b --set lora.rank=16 --out qlora.json
 python -m genai30.lora.config_cli check qlora.json --gpu a100-40 --shape 8b
@@ -32,8 +32,9 @@ pip install -e .[qlora]                      # then QLoRAConfig.load("qlora.json
 
 ## Limits
 
-- **Nothing was trained and no real object was built.** `torch` could not be installed here (the CPU wheel host is blocked in this environment), so the 4 tests that build the real `BitsAndBytesConfig`, `LoraConfig`, `SFTConfig` and `build_objects` result were skipped. Run them with `pip install -e .[qlora,dev]`; `build_objects` also needs a GPU, because `SFTConfig` refuses bf16 and fp16 without one.
-- **What I did instead:** I read the source (without importing it) of transformers 4.57.0, 5.0.0 and 5.27.1, TRL 0.19.1, 0.20.0 and 1.20.0 and peft 0.22.0, and confirmed that every argument name the config emits exists there. That checks names, not behaviour. Older peft releases were not read; the names it uses are long-standing.
+- **Nothing was trained, and no model was loaded.** The config's arguments were passed to the real classes on a CPU machine with torch 2.16, transformers 5.27.1, peft 0.22.0 and trl 1.20.0, and the 3 tests that do that pass. The `SFTConfig` one switches both mixed-precision flags off, because `SFTConfig` refuses bf16 and fp16 without a GPU. For the same reason `QLoRAConfig.build_objects` was only run against stand-in classes; its real test needs a GPU and was skipped. The 3 real-library tests skip by themselves when the libraries are missing (`pip install -e .[qlora,dev]` installs them).
+- **Names were also read across versions** (without importing the code): transformers 4.57.0, 5.0.0 and 5.27.1, TRL 0.19.1, 0.20.0 and 1.20.0, and peft 0.22.0. Every argument the config emits exists in each. That checks names, not behaviour, and only the newest release of each was built for real. Older peft releases were not read; the names it uses are long-standing.
+- **`gradient_checkpointing` is on its way out.** Running the real class showed what the source reading did not: transformers 5.27 warns that `gradient_checkpointing` and `gradient_checkpointing_kwargs` are deprecated and will be removed in v6, in favour of `activation_checkpointing` and `activation_checkpointing_kwargs`. The config still emits the old names, which all three versions above accept. Expect to change them when you move to v6.
 - **The paper's values are for the paper's setup:** LLaMA models from 7B to 65B on instruction data, with its own training code. They are starting points, not tuned for your model or data. The warmup (10 steps), `max_length` (1,024), `save_steps` (200), `logging_steps` (10) and optimizer defaults are my choices.
 - **The thresholds behind the warnings are rules of thumb of mine** (a learning rate outside 1e-5 to 1e-3, for example). The bf16-on-T4 check is a warning, not an error, because depending on the PyTorch version bf16 is refused or emulated slowly there. I could not test it on a T4.
 - **The memory check is Day 24's formula, not a measurement.** It is only as good as that estimate, and it assumes `max_length` tokens in every sequence.
