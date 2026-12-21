@@ -2,6 +2,7 @@ import json
 import os
 import subprocess
 import sys
+import types
 from dataclasses import replace
 from pathlib import Path
 
@@ -536,7 +537,19 @@ def test_importing_the_package_does_not_import_the_training_libraries():
     assert done.stdout.strip() == "[]"
 
 
-# ---------- the real libraries (skipped unless the qlora extra and torch are installed) ----------
+def test_build_objects_hands_the_kwargs_to_the_three_classes(monkeypatch):
+    """The glue only: stand-in modules record what they are given, so this needs none of the real libraries."""
+    for module, name in (("peft", "LoraConfig"), ("trl", "SFTConfig"), ("transformers", "BitsAndBytesConfig")):
+        stand_in = types.ModuleType(module)
+        setattr(stand_in, name, lambda tag=name, **kwargs: (tag, kwargs))
+        monkeypatch.setitem(sys.modules, module, stand_in)
+    assert DEFAULT.build_objects() == {"lora": ("LoraConfig", DEFAULT.lora.peft_kwargs()),
+                                       "sft": ("SFTConfig", DEFAULT.train.sft_kwargs()),
+                                       "quantization": ("BitsAndBytesConfig", DEFAULT.quant.bnb_kwargs())}
+    assert "quantization" not in tweak(quant={"bits": 16}).build_objects()
+
+
+# ---------- the real libraries (the first three skip unless torch, transformers, peft and trl are installed) ----------
 
 def test_the_kwargs_build_a_real_bitsandbytes_config():
     pytest.importorskip("torch")
