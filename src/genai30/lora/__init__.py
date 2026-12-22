@@ -3,7 +3,9 @@ from .config import (BIAS, COMPUTE_DTYPES, NO_BF16, PRECISIONS, QUANT_TYPES, REP
                      Quantization, Training, recommend, resolve_gpu)
 from .memory import (ADAPTER_BYTES, BITS, GPUS, OPTIMIZER_BYTES, Estimate, activation_bytes, compare, estimate,
                      format_table, full_finetune, weight_bits)
+from .sft import Plan, detect_gpu, load_model, load_tokenizer, make_plan, preflight, read_rows, run_sft
 from .spec import ALL_LINEAR, ATTENTION, MLP, PRESETS, ModelSpec, resolve_targets
+from .wandb_hooks import LOG_MODELS, WANDB_MODES, saved_login, secret, wandb_env, wandb_login_issue, wandb_run
 
 __all__ = [
     "ADAPTER_BYTES",
@@ -15,6 +17,7 @@ __all__ = [
     "Estimate",
     "GPUS",
     "Issue",
+    "LOG_MODELS",
     "Lora",
     "MLP",
     "ModelSpec",
@@ -22,22 +25,36 @@ __all__ = [
     "OPTIMIZER_BYTES",
     "PRECISIONS",
     "PRESETS",
+    "Plan",
     "QLoRAConfig",
     "QUANT_TYPES",
     "Quantization",
     "REPORTERS",
     "SCHEDULERS",
     "Training",
+    "WANDB_MODES",
     "activation_bytes",
     "check",
     "compare",
+    "detect_gpu",
     "errors",
     "estimate",
     "format_table",
     "full_finetune",
+    "load_model",
+    "load_tokenizer",
+    "make_plan",
+    "preflight",
+    "read_rows",
     "recommend",
     "resolve_gpu",
     "resolve_targets",
+    "run_sft",
+    "saved_login",
+    "secret",
     "summarize",
+    "wandb_env",
+    "wandb_login_issue",
+    "wandb_run",
     "weight_bits",
 ]
