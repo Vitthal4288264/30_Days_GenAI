@@ -1,6 +1,8 @@
 from .check import Issue, check, errors, summarize
 from .config import (BIAS, COMPUTE_DTYPES, NO_BF16, PRECISIONS, QUANT_TYPES, REPORTERS, SCHEDULERS, Lora, QLoRAConfig,
                      Quantization, Training, recommend, resolve_gpu)
+from .loss import (Comparison, Score, bits_per_token, compare_logprobs, cross_entropy, log_softmax, logprob_of, perplexity,
+                   score)
 from .memory import (ADAPTER_BYTES, BITS, GPUS, OPTIMIZER_BYTES, Estimate, activation_bytes, compare, estimate,
                      format_table, full_finetune, weight_bits)
 from .sft import Plan, detect_gpu, load_model, load_tokenizer, make_plan, preflight, read_rows, run_sft
@@ -14,6 +16,7 @@ __all__ = [
     "BIAS",
     "BITS",
     "COMPUTE_DTYPES",
+    "Comparison",
     "Estimate",
     "GPUS",
     "Issue",
@@ -31,11 +34,15 @@ __all__ = [
     "Quantization",
     "REPORTERS",
     "SCHEDULERS",
+    "Score",
     "Training",
     "WANDB_MODES",
     "activation_bytes",
+    "bits_per_token",
     "check",
     "compare",
+    "compare_logprobs",
+    "cross_entropy",
     "detect_gpu",
     "errors",
     "estimate",
@@ -43,7 +50,10 @@ __all__ = [
     "full_finetune",
     "load_model",
     "load_tokenizer",
+    "log_softmax",
+    "logprob_of",
     "make_plan",
+    "perplexity",
     "preflight",
     "read_rows",
     "recommend",
@@ -51,6 +61,7 @@ __all__ = [
     "resolve_targets",
     "run_sft",
     "saved_login",
+    "score",
     "secret",
     "summarize",
     "wandb_env",
