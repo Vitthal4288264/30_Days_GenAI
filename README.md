@@ -22,8 +22,8 @@ README, code, tests and demo; when a day builds on the previous one, the earlier
 Root `pytest` runs the cumulative package in `src/` and `tests/` and skips the snapshots. Run a snapshot with:
 
 ```bash
-pytest Day-26
-python Day-26/demo.py
+pytest Day-27
+python Day-27/demo.py
 ```
 
 ## Progress
@@ -56,7 +56,7 @@ python Day-26/demo.py
 | 24 | [LoRA and QLoRA calculator: trainable weights and GPU memory by quantization](days/day24_lora_calculator/README.md) | done |
 | 25 | [QLoRA config builder: paper defaults, strict JSON, and a checker for the model, the library versions and the GPU](days/day25_qlora_config/README.md) | done |
 | 26 | [TRL SFT training script: dry run, Colab-ready, Weights & Biases hooks](days/day26_sft_script/README.md) | done |
-| 27 | Fine-tune evaluation utilities | |
+| 27 | [Fine-tune evaluation: cross-entropy, perplexity and a base-versus-tuned report](days/day27_finetune_eval/README.md) | done |
 | 28 | Structured outputs with Pydantic | |
 | 29 | Multi-agent planner | |
 | 30 | Capstone: agents in a Gradio UI | |
