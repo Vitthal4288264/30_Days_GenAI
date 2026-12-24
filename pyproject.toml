@@ -21,6 +21,7 @@ qlora = ["torch>=2.2", "transformers>=4.57", "peft>=0.12", "trl>=0.19.1"]  # bui
 train = ["torch>=2.2", "transformers>=4.57", "peft>=0.12", "trl>=0.19.1", "datasets", "bitsandbytes; sys_platform == 'linux'"]  # the SFT script (Day 26)
 wandb = ["wandb"]  # Weights & Biases logging for the SFT script (Day 26)
 eval = ["torch>=2.2", "transformers>=4.57", "peft>=0.12", "bitsandbytes; sys_platform == 'linux'"]  # score a base model and its adapter (Day 27)
+structured = ["pydantic>=2.10"]  # validated model output: the deal scanner (Day 28)
 
 [tool.setuptools.packages.find]
 where = ["src"]
