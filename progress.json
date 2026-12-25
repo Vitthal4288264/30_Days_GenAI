@@ -29,6 +29,7 @@
     {"day": 25, "feature": "QLoRA config builder: paper defaults, strict JSON and a checker for the model, library versions and GPU", "date": "2026-12-22"},
     {"day": 26, "feature": "TRL SFT training script: dry run, Colab-ready, Weights & Biases hooks, checked on a tiny model on the CPU", "date": "2026-12-23"},
     {"day": 27, "feature": "Fine-tune evaluation: cross-entropy, perplexity and a base-versus-tuned report for a LoRA adapter, checked against the Trainer's eval loss on a tiny model on the CPU", "date": "2026-12-24"},
-    {"day": 28, "feature": "Structured outputs: a Pydantic deal scanner with validation, context-aware checks and a retry loop that feeds the errors back", "date": "2026-12-25"}
+    {"day": 28, "feature": "Structured outputs: a Pydantic deal scanner with validation, context-aware checks and a retry loop that feeds the errors back", "date": "2026-12-25"},
+    {"day": 29, "feature": "Multi-agent planner: an ensemble price estimator with fitted blend weights, a planner that runs scan, estimate and alert in order or as tools for a model, and one shared agent log", "date": "2026-12-26"}
   ]
 }
