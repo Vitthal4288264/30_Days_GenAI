@@ -22,8 +22,8 @@ README, code, tests and demo; when a day builds on the previous one, the earlier
 Root `pytest` runs the cumulative package in `src/` and `tests/` and skips the snapshots. Run a snapshot with:
 
 ```bash
-pytest Day-28
-python Day-28/demo.py
+pytest Day-29
+python Day-29/demo.py
 ```
 
 ## Progress
@@ -58,5 +58,5 @@ python Day-28/demo.py
 | 26 | [TRL SFT training script: dry run, Colab-ready, Weights & Biases hooks](days/day26_sft_script/README.md) | done |
 | 27 | [Fine-tune evaluation: cross-entropy, perplexity and a base-versus-tuned report](days/day27_finetune_eval/README.md) | done |
 | 28 | [Structured outputs: a Pydantic deal scanner with validation and retry](days/day28_structured_outputs/README.md) | done |
-| 29 | Multi-agent planner | |
+| 29 | [Multi-agent planner: an ensemble price estimator, tool orchestration and an agent log](days/day29_multi_agent_planner/README.md) | done |
 | 30 | Capstone: agents in a Gradio UI | |
